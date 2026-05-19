@@ -1,0 +1,105 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ name }} | Portfolio</title>
+    <link rel="stylesheet" href="{% static 'portfolio_app/css/style.css' %}">
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top">Portfolio</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Available for web projects</p>
+          <h1>{{ name }}</h1>
+          <p class="role">{{ role }}</p>
+          <p class="intro">{{ intro }}</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Work</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="profile-panel" aria-label="Profile summary">
+          <div class="avatar">YN</div>
+          <div>
+            <p class="panel-label">Focus</p>
+            <p>Django backends, responsive frontend pages, and clean local-first apps.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Simple sites that feel clear and fast.</h2>
+        </div>
+        <p class="section-text">
+          This portfolio is powered by Django on the backend and uses plain HTML, CSS,
+          and JavaScript on the frontend. Replace the sample text with your own name,
+          projects, and contact details.
+        </p>
+        <div class="skills">
+          {% for skill in skills %}
+            <span>{{ skill }}</span>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Featured work</h2>
+        </div>
+        <div class="project-grid">
+          {% for project in projects %}
+            <article class="project-card">
+              <p class="project-number">0{{ forloop.counter }}</p>
+              <h3>{{ project.name }}</h3>
+              <p>{{ project.desc }}</p>
+              <span>{{ project.tech }}</span>
+            </article>
+          {% endfor %}
+        </div>
+        <a class="text-link" href="{% url 'portfolio_app:projects' %}">See all projects</a>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let us build something useful.</h2>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name">
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com">
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="Tell me about your project"></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Built with Django, HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="{% static 'portfolio_app/js/main.js' %}"></script>
+  </body>
+</html>
