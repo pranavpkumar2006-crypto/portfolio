@@ -1,0 +1,83 @@
+.header__menu ul li .dropdown li a {
+  color: #111111;
+}
+
+.header__menu ul li .dropdown li a:hover {
+  color: #5c00ce;
+}
+
+.hero__text p,
+.about__text p,
+.service__item p,
+.event__item__text p {
+  font-size: 16px;
+}
+
+.djoz-player {
+  align-items: center;
+  display: flex;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.djoz-player .player_bars {
+  align-items: center;
+  display: flex;
+  flex: 1;
+  gap: 14px;
+}
+
+.djoz-player .jp-progress {
+  background: #ebebeb;
+  border-radius: 20px;
+  flex: 1;
+  height: 6px;
+  overflow: hidden;
+}
+
+.djoz-player .jp-seek-bar,
+.djoz-player .jp-play-bar {
+  height: 100%;
+}
+
+.djoz-player .jp-play-bar {
+  background: linear-gradient(90deg, #5c00ce, #ff006c);
+  width: 34%;
+}
+
+.djoz-player .jp-current-time {
+  color: transparent;
+}
+
+.djoz-player .jp-duration {
+  color: #444444;
+  font-size: 14px;
+}
+
+.footer__newslatter .contact-form {
+  position: relative;
+}
+
+.footer__newslatter .contact-form button {
+  align-items: center;
+  background: #5c00ce;
+  border: 0;
+  color: #ffffff;
+  display: flex;
+  height: 50px;
+  justify-content: center;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 50px;
+}
+
+@media only screen and (max-width: 767px) {
+  .header__right__social {
+    display: none;
+  }
+
+  .hero__text h1 {
+    font-size: 54px;
+  }
+}

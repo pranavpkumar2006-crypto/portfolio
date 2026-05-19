@@ -1,0 +1,73 @@
+.navbar-brand {
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.normal-link {
+  cursor: pointer;
+}
+
+.astro-skill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.astro-skill-grid span {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 999px;
+  color: #ffffff;
+  padding: 6px 14px;
+}
+
+.astro-experience p {
+  margin-bottom: 8px;
+}
+
+.astro-local-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.astro-outline {
+  background: transparent;
+  border: 1px solid #ffffff;
+}
+
+.astro-project-page {
+  padding-top: 80px;
+}
+
+.astro-project-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 40px auto;
+  max-width: 1120px;
+}
+
+.astro-project-card {
+  padding: 24px;
+}
+
+.astro-project-card img {
+  display: block;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.astro-project-card h2 {
+  color: #ffffff;
+  font-size: 1.8rem;
+}
+
+.astro-project-card p {
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .astro-project-grid {
+    grid-template-columns: 1fr;
+  }
+}

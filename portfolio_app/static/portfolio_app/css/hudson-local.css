@@ -1,0 +1,94 @@
+.text-logo {
+  color: var(--color-text-dark);
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.text-logo:hover {
+  color: var(--color-1);
+}
+
+.s-header__menu-links li a {
+  white-space: nowrap;
+}
+
+.s-intro__social span,
+.s-footer__social span {
+  color: var(--color-text-dark);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.s-footer__social span {
+  color: var(--color-text-light);
+}
+
+.s-intro__content-media img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.scroll-icon {
+  align-items: center;
+  background: var(--color-1);
+  border-radius: 50%;
+  color: var(--color-white);
+  display: flex;
+  font-weight: 900;
+  height: 4.8rem;
+  justify-content: center;
+  width: 4.8rem;
+}
+
+.hudson-feature-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 3rem;
+}
+
+.hudson-feature-grid article {
+  border-top: 1px solid var(--color-border);
+  padding-top: 2rem;
+}
+
+.hudson-feature-grid strong {
+  color: var(--color-text-dark);
+  display: block;
+  font-size: 2.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.hudson-projects-page {
+  padding-top: 14rem;
+}
+
+.hudson-static-card {
+  background: var(--color-gray-1);
+  padding: 2rem;
+}
+
+.hudson-static-card p {
+  margin-bottom: 0;
+}
+
+.ss-go-top a {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
+}
+
+@media screen and (max-width: 800px) {
+  .hudson-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .text-logo {
+    font-size: 2.2rem;
+  }
+}

@@ -1,0 +1,51 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign Up | Portfolio</title>
+    <link rel="stylesheet" href="{% static 'portfolio_app/css/style.css' %}">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="{% url 'portfolio_app:index' %}">Portfolio</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="{% url 'portfolio_app:index' %}#about">About</a>
+        <a href="{% url 'portfolio_app:index' %}#projects">Projects</a>
+        <a href="{% url 'portfolio_app:signin' %}">Sign In</a>
+      </nav>
+    </header>
+
+    <main class="auth-page">
+      <section class="auth-card">
+        <p class="eyebrow">Create account</p>
+        <h1>Sign Up</h1>
+        {% if error %}
+          <p class="flash error">{{ error }}</p>
+        {% endif %}
+        <form method="post" class="auth-form">
+          {% csrf_token %}
+          <label for="username">
+            Username
+            <input type="text" id="username" name="username" autocomplete="username" required>
+          </label>
+          <label for="email">
+            Email
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </label>
+          <label for="password">
+            Password
+            <input type="password" id="password" name="password" autocomplete="new-password" required>
+          </label>
+          <label for="confirm_password">
+            Confirm Password
+            <input type="password" id="confirm_password" name="confirm_password" autocomplete="new-password" required>
+          </label>
+          <button type="submit" class="button primary">Sign Up</button>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="{% url 'portfolio_app:signin' %}">Sign in</a></p>
+      </section>
+    </main>
+  </body>
+</html>
